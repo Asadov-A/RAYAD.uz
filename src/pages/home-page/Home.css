@@ -1,0 +1,36 @@
+.sect-1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    width: 100%;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSob1BPppoHH-yby_yG7OY5WyFpBIMP0JLCMg&s');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    flex-direction: column;
+}
+
+.sect-1 h1{
+    font-size: 30px;
+    color: white;
+    margin-bottom: 10px;
+    margin-top: -60px;
+}
+
+.sect-1 h2{
+    font-size: 100px;
+    color: white;
+    font-family: "Playwrite CA", cursive;
+    font-weight: 400;
+}
+
+.sect-1 p{
+    font-size: 26px;
+    color: aliceblue;
+    margin-top: -20px;
+}
+
+.sect-1 p span{
+    color: rgb(0, 55, 6);
+}
