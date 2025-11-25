@@ -11,3 +11,6 @@ body {
   background-color: white;
   padding-top: 90px;
 }
+header{
+  z-index: 999;
+}

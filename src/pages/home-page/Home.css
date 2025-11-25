@@ -4,7 +4,7 @@
     justify-content: center;
     height: 90vh;
     width: 100%;
-    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSob1BPppoHH-yby_yG7OY5WyFpBIMP0JLCMg&s');
+    background-image: url('../../assets/sect-1.jpg');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -23,14 +23,25 @@
     color: white;
     font-family: "Playwrite CA", cursive;
     font-weight: 400;
+    z-index: 2;
 }
 
 .sect-1 p{
     font-size: 26px;
     color: aliceblue;
     margin-top: -20px;
+    background-color: rgba(0, 0, 0, 0.841);
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    border-radius: 14px;
+    
 }
 
 .sect-1 p span{
-    color: rgb(0, 55, 6);
+    color: rgb(0, 116, 14);
+    margin: 0 8px;
+    z-index: 2;
 }

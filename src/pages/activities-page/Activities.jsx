@@ -7,8 +7,8 @@ function Activities() {
   return (
     <>
     <Header />
-    <div>Activities</div>
-    <Footer />
+    <div className='coming-soon'><h1>Coming Soon . . .</h1></div>
+  
     </>
   )
 }

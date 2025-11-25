@@ -12,7 +12,7 @@ function Home() {
       <section className="sect-1">
         <h1>Welcome to</h1>
         <h2>RAYAD</h2>
-        <p>resort <span>&</span> spa hotel</p>
+        <p>Resort <span>&</span> Spa Hotel</p>
       </section>
     </main>
 
